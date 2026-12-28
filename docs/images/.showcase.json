@@ -1,0 +1,144 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Obsidian research wiki on latent-space reasoning and inter-agent communication beyond the discrete token bottleneck.",
+   "icon_sha256": "727665a2e4b18c8dea4aa1393516326b378321452f6c1a8f5216290bf924c0cd",
+   "language": "Python",
+   "license": "NOASSERTION",
+   "override_sha256": "db2a0e0ce9a9e70feb29f69f36aec4d98b87d6519a4caf36502fe948910bb24d",
+   "owner": "CompleteTech-LLC-AI-Research",
+   "repo": "beyond-the-token-bottleneck",
+   "topics": [
+    "ai-research",
+    "complete-tech-ai-research",
+    "completetech",
+    "latent-reasoning",
+    "llm",
+    "multi-agent",
+    "obsidian",
+    "python",
+    "research",
+    "research-wiki"
+   ],
+   "type": "research",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "715213a6095030533e2c9244776bb7b330d0ad8360b6bc62a77b9897c74aef07"
+   },
+   "assets/banner.jpg": {
+    "sha256": "60d2fe3eb0725f6c03ea05688d4c0e771c956e94c94dcca650cab10f37127b17"
+   },
+   "assets/graph-color-groups.png": {
+    "sha256": "009dae4a689782d9e7681819e2119948b8688064e3cf608e64e305735e5caa0c"
+   },
+   "docs/images/banner.png": {
+    "sha256": "c6f83ba176eb702e4d3c9032650f4bf4f1067cd9cc1556ae26b7348a7299f3ab"
+   },
+   "docs/images/card.svg": {
+    "sha256": "6157c9ea305ad5783ecc1cea00644cf9aec54437e2f010a32bc7be2be5c93a4d"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "70ab93fa5699910ae13fabcfd9e69b11abfd185c0b15865b37f8e61431482c4a",
+ "inputs": {
+  "description": "Obsidian research wiki on latent-space reasoning and inter-agent communication beyond the discrete token bottleneck.",
+  "icon_sha256": "727665a2e4b18c8dea4aa1393516326b378321452f6c1a8f5216290bf924c0cd",
+  "language": "Python",
+  "license": "NOASSERTION",
+  "override_sha256": "db2a0e0ce9a9e70feb29f69f36aec4d98b87d6519a4caf36502fe948910bb24d",
+  "owner": "CompleteTech-LLC-AI-Research",
+  "repo": "beyond-the-token-bottleneck",
+  "topics": [
+   "ai-research",
+   "complete-tech-ai-research",
+   "completetech",
+   "latent-reasoning",
+   "llm",
+   "multi-agent",
+   "obsidian",
+   "python",
+   "research",
+   "research-wiki"
+  ],
+  "type": "research",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 149931,
+   "chips": [
+    {
+     "box": [
+      520,
+      237.2,
+      204.1,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "27 sources tracked"
+    },
+    {
+     "box": [
+      736.1,
+      237.2,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    }
+   ],
+   "fingerprint": "70ab93fa5699910ae13fabcfd9e69b11abfd185c0b15865b37f8e61431482c4a",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1202906052,
+   "scale": 2,
+   "sha256": "c6f83ba176eb702e4d3c9032650f4bf4f1067cd9cc1556ae26b7348a7299f3ab"
+  },
+  "card.svg": {
+   "bytes": 25925,
+   "fingerprint": "70ab93fa5699910ae13fabcfd9e69b11abfd185c0b15865b37f8e61431482c4a",
+   "repository_id": 1202906052,
+   "sha256": "6157c9ea305ad5783ecc1cea00644cf9aec54437e2f010a32bc7be2be5c93a4d"
+  }
+ },
+ "provenance": {
+  "fingerprint": "70ab93fa5699910ae13fabcfd9e69b11abfd185c0b15865b37f8e61431482c4a",
+  "first_run_at": "2026-12-28T23:05:10Z",
+  "last_changed_at": "2026-12-28T23:05:10Z",
+  "last_run_at": "2026-12-28T23:05:10Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "assets/graph-color-groups.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
